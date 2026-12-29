@@ -139,10 +139,6 @@ merge_shell_config() {
 }
 
 merge_shell_config .bashrc "$HOME/.bashrc" || exit 1
-merge_shell_config .bash_profile "$HOME/.bash_profile" || exit 1
 
 # Copying common files
 cp -rf .tmux* .vim* "$HOME/"
-
-# Copying tools
-cp -f sshLocalLinux.sh /c/Users/pushpe5x/tools/
